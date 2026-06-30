@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Badeen+Display&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    
+    <title>To do list app</title>
+</head>
+<body>
+    <main>
+     <div class="topbanner" id="topbanner">
+        <div id="ahleenbox">
+          <div id="ahleen"><h1>Notes app</h1></div>
+        </div>
+        <div><img src="notebook.png" width="700px" height="auto" id="logoimg"></div>
+      </div>
+      <div class="main">      
+        <div id="topArea">
+        <div id="textDiv"><h3 id="myNotes"> My notes</h3>
+        <div id="line1"></div>
+      </div>
+        <div id="buttonDiv"><button id="NewButton" type="button"><p>New note</p><div class="imgdiv" id="newbtnimg"></div></button></div>
+      </div>
+
+      <div id="notesht">
+        <h1 id="notestxt">
+
+        
+  
+        </h1>
+      </div>
+      
+    </main>
+
+    <div id="PopupParent">
+      <div id="newNotePopup">
+        <button id="btnclose">X</button>      
+       <p id="popupText">Create a new note</p>
+      <div id="inputSubmit">
+        <input type="text" id="noteinput" placeholder="">
+        <button id="newsubmit">
+        <p>confirm</p>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+</svg>
+
+</button>
+      </div>
+      <div class="istodo">
+        <input type="checkbox" id="istodo">
+        <p>is it a to do</p> 
+      </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

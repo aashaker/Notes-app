@@ -1,0 +1,370 @@
+html {
+}
+body {
+  background-color: #cbc1b8;
+  display: flex;
+  flex-direction: row-reverse;
+  background-image: url(book&stuffBG.svg);
+  background-size: 15rem;
+  padding: 0px;
+  margin: 0px;
+}
+.topbanner h1 {
+  color: #384a2f;
+  font-weight: 900;
+  font-size: 4rem;
+  font-family: "Badeen Display", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+h3 {
+  color: #384a2f;
+  font-weight: 900;
+  font-size: 2rem;
+  font-family: "Badeen Display", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+p {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 1.5rem;
+}
+.topbanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: calc(fit-content + 100px);
+  background-image: url(caligraphy.svg);
+  background-repeat: repeat;
+  background-size: 425px;
+  background-color: #cbc1b8;
+  flex-wrap: wrap-reverse;
+  flex-grow: 1;
+}
+.topbanner img {
+  width: 400px;
+  padding-top: 42px;
+  padding-bottom: 42px;
+}
+main {
+  background-color: #cbc1b8;
+  margin-left: auto;
+  margin-right: auto;
+  min-width: fit-content;
+  max-width: 1100px;
+  min-height: 100vh;
+  width: 100vw;
+  height: fit-content;
+  box-shadow: 0px -50px 50px #918d89;
+}
+.main {
+  padding: 50px;
+}
+#topArea {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  justify-content: space-evenly;
+  align-items: center;
+}
+#textDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: fit-content;
+  width: 70%;
+}
+#line1 {
+  width: 80%;
+  min-height: 10px;
+  background-color: #384a2f;
+  border-radius: 5px;
+}
+#buttonDiv {
+  display: flex;
+  justify-content: center;
+  min-width: 200px;
+  width: 30%;
+  height: 120px;
+}
+#NewButton {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  width: 100%;
+  justify-content: space-around;
+  font-size: 1.5rem;
+  color: #cbc1b8;
+  overflow-wrap:normal;
+  mask-image: url(buttonright.svg);
+  mask-repeat: no-repeat;
+  padding: 50px;
+  mask-size: 10rem;
+  mask-position: center;
+  border: 0px;
+  transition:
+    transform 0.3s ease-in-out,
+    background-color 0.3s ease-in-out,
+    color 0.3s ease-in-out;
+  background-color: #384a2f;
+}
+#newbtnimg {
+  width: 50px;
+  height: 50px;
+  background-color: #cbc1b8;
+  mask-image: url(writing.png);
+  mask-repeat: no-repeat;
+  mask-size: contain;
+  mask-position: center;
+  transition:
+    transform 0.3s ease-in-out,
+    background-color 0.3s ease-in-out,
+    color 0.3s ease-in-out;
+}
+
+#NewButton:hover {
+  background-color: #0c1f33;
+  transform: translateY(-20%);
+  color: #c7cdd4;
+}
+#NewButton:hover #newbtnimg {
+  background-color: #c7cdd4;
+}
+button #imgdiv {
+  padding: 15px;
+}
+
+.checkboxparent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10%;
+  height: 100%;
+}
+.checkboxparent input {
+  width: 2rem;
+  height: 2rem;
+}
+
+#notesht P {
+  color: #384a2f;
+}
+
+.topbanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: calc(fit-content + 100px);
+  background-image: url(caligraphy.svg);
+  background-repeat: repeat;
+  background-size: 500px;
+  background-color: #cbc1b8;
+  flex-wrap: wrap-reverse;
+}
+#PopupParent {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  background: rgba(93, 93, 93, 0.2);
+  backdrop-filter: blur(5px);
+  #newNotePopup p {
+    font-size: 1.5rem;
+  }
+}
+#newNotePopup {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  width: 70%;
+  height: 70%;
+  background: rgba(170, 170, 170, 0.5);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex-wrap: nowrap;
+}
+#btnclose {
+  width: 100%;
+  height: 10%;
+  background-color: rgba(192, 192, 192, 0);
+  border-radius: 16px;
+  font-size: 40px;
+}
+#inputSubmit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#noteinput {
+  width: 65%;
+  height: 2rem;
+  border-radius: 8px 0px 0px 8px;
+  padding: 5px;
+  font-size: 1.5rem;
+}
+#newsubmit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2rem;
+  width: 25%;
+  border-radius: 0px 8px 8px 0px;
+  padding: 21px;
+  font-size: 1.5rem;
+}
+#newsubmit svg {
+  padding: 0px;
+  padding-left: 2rem;
+}
+
+:root {
+  --checkbox-border-color: #384a2f;
+  --checkbox-checked-color: #384a2f;
+  --checkbox-hover-color: none;
+  --checkbox-disabled-bg-color: #d9d9d9;
+}
+
+input[type="checkbox"] {
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  margin: 6px;
+  padding: 0;
+  border: 2px solid var(--checkbox-border-color);
+  appearance: none;
+  background-color: transparent;
+  outline: none;
+  transition: outline 0.1s;
+}
+
+input[type="checkbox"]:checked {
+  background-size: cover;
+  padding: 2px;
+}
+
+input[type="checkbox"]:not(:disabled):checked {
+  border-color: var(--checkbox-checked-color);
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 32 32" xml:space="preserve"><path style="fill: %23274c77" d="M11.941,28.877l-11.941-11.942l5.695-5.696l6.246,6.246l14.364-14.364L32,8.818"/></svg>');
+}
+
+input[type="checkbox"]:disabled {
+  background-color: var(--checkbox-disabled-bg-color);
+}
+
+input[type="checkbox"]:disabled:checked {
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 32 32" xml:space="preserve"><path style="fill: %238b8c89" d="M11.941,28.877l-11.941-11.942l5.695-5.696l6.246,6.246l14.364-14.364L32,8.818"/></svg>');
+}
+
+@media (hover: hover) {
+  input[type="checkbox"]:not(:disabled):hover {
+    background-color: var(--checkbox-hover-color);
+    outline: 6px solid var(--checkbox-hover-color);
+    transform: scale(1.05);
+  }
+}
+
+input[type="checkbox"]:focus-visible {
+  outline: 6px solid var(--checkbox-hover-color);
+  transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  input[type="checkbox"] {
+    transition: none;
+  }
+}
+
+.istodo {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 30px;
+}
+.istodo p {
+  padding-right: 30px;
+}
+#istodo {
+  padding: 5px;
+  width: 2rem;
+  height: 2rem;
+}
+#notesht {
+  margin-top: 50px;
+  height: 1000px;
+}
+#notes {
+  background-color: rgb(255, 60, 60);
+  display: block;
+}
+.note {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+svg,
+button img {
+  width: 2rem;
+  height: autox;
+}
+.notetxt {
+  display: flex;
+  justify-content: start;
+  width: 60%;
+}
+
+.notedel {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  width: 30%;
+  gap: px;
+}
+
+.notebtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+}
+
+svg.noteedit,
+svg.notedelbtn {
+  stroke: #384a2f;
+  transition:
+    transform 0.3s ease-in-out,
+    background-color 0.3s ease-in-out,
+    color 0.3s ease-in-out;
+}
+svg.noteedit:hover,
+svg.notedelbtn:hover {
+  transform: translateY(-20%);
+  height: auto;
+  stroke: #662e2b;
+}
+svg.noteedit:hover {
+  transform: rotate(-45deg);
+}
+svg.notedelbtn:hover {
+  transform: rotate(30deg);
+}
